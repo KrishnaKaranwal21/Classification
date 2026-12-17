@@ -1,0 +1,15 @@
+image,obj_id,class,counted,reason,height_m,conf,azimuth_deg,elevation_deg,foot_el_deg,dist_m,n_views,seen_in,pano_x,pano_y
+R02A_P2.jpg,S01,road_sign,1,,2.8,0.38,-128.8,-2.5,-8.8,12.9,1,y-135_p0,582,1052
+R02A_P2.jpg,S02,road_sign,1,,2.6,0.33,-99.4,-1.3,-3.6,32.2,2,y-90_p25;y-135_p25,916,1038
+R02A_P2.jpg,I01,road_sign,0,not_roadside,4.8,0.36,-83.6,0.1,-0.7,173.8,1,y-45_p25,1096,1022
+R02A_P2.jpg,S03,road_sign,1,,1.4,0.42,-65.2,-2.6,-4.1,28.0,4,y-90_p0;y-45_p0;y-90_p25;y-45_p25,1306,1053
+R02A_P2.jpg,I02,road_sign,0,not_roadside,,0.36,38.8,21.5,19.3,,1,y0_p0,2489,779
+R02A_P2.jpg,I03,street_light,0,short_lamp,,0.39,-136.3,3.8,-0.0,,3,y-135_p0;y-180_p0;y-135_p25,497,980
+R02A_P2.jpg,L01,street_light,1,,21.8,0.35,-120.0,2.0,-0.4,289.7,1,y-135_p25,682,1001
+R02A_P2.jpg,I04,street_light,0,short_lamp,5.5,0.31,-84.0,0.8,-2.2,51.1,1,y-45_p25,1092,1014
+R02A_P2.jpg,L02,street_light,1,,11.1,0.41,-77.2,5.2,-3.6,32.2,4,y-90_p0;y-90_p25;y-45_p0;y-45_p0,1169,964
+R02A_P2.jpg,L03,street_light,1,,17.2,0.41,5.3,24.4,-12.8,8.8,4,y0_p25;y0_p25;y45_p25;y0_p0,2108,746
+R02A_P2.jpg,L04,street_light,1,,32.5,0.52,76.4,8.5,-1.1,104.3,5,y90_p0;y90_p25;y45_p0;y45_p25;y45_p0,2917,927
+R02A_P2.jpg,I05,street_light,0,not_roadside,18.7,0.39,161.8,21.6,-9.3,12.3,1,y135_p25,3888,778
+R02A_P2.jpg,I06,street_light,0,not_roadside,,0.37,176.2,10.6,4.2,,1,y-180_p25,4052,903
+R02A_P2.jpg,K01,traffic_cone,1,,1.1,0.82,-91.2,-3.1,-4.5,25.3,4,y-90_p25;y-90_p0;y-135_p0;y-90_p-45,1010,1059
