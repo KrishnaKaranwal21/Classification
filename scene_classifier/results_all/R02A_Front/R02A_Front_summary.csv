@@ -1,0 +1,8 @@
+image,item,count
+R02A_Front.jpg,roadside trees counted,10
+R02A_Front.jpg,trees far (not counted),11
+R02A_Front.jpg,trees off the road / shrubs (not counted),2
+R02A_Front.jpg,road_sign,2
+R02A_Front.jpg,street_light,3
+R02A_Front.jpg,traffic_cone,3
+R02A_Front.jpg,objects ignored (inside / short lamps),6

@@ -1,0 +1,575 @@
+image,class,sphere_pct,pano_pct
+R02A_Back.jpg,sky,0.641,0.496
+R02A_Back.jpg,cloud,13.069,20.997
+R02A_Back.jpg,tree,24.642,20.339
+R02A_Back.jpg,palm,1.774,1.189
+R02A_Back.jpg,grass,0.043,0.028
+R02A_Back.jpg,bush / plant,0.26,0.469
+R02A_Back.jpg,earth / soil,0.483,0.311
+R02A_Back.jpg,road,43.65,45.851
+R02A_Back.jpg,footpath,1.806,1.159
+R02A_Back.jpg,building,10.616,7.144
+R02A_Back.jpg,wall,1.438,0.919
+R02A_Back.jpg,fence / railing,0.058,0.106
+R02A_Back.jpg,vehicle,0.769,0.49
+R02A_Back.jpg,person,0.274,0.175
+R02A_Back.jpg,pole,0.059,0.038
+R02A_Back.jpg,street light,0.068,0.048
+R02A_Back.jpg,signboard,0.055,0.035
+R02A_Back.jpg,other,0.296,0.206
+R02A_Front.jpg,sky,0.134,0.099
+R02A_Front.jpg,cloud,22.55,30.941
+R02A_Front.jpg,tree,15.69,11.07
+R02A_Front.jpg,palm,0.061,0.04
+R02A_Front.jpg,grass,0.093,0.059
+R02A_Front.jpg,bush / plant,0.155,0.099
+R02A_Front.jpg,earth / soil,0.902,0.577
+R02A_Front.jpg,road,42.456,45.087
+R02A_Front.jpg,footpath,1.106,0.72
+R02A_Front.jpg,building,14.445,9.694
+R02A_Front.jpg,wall,0.065,0.041
+R02A_Front.jpg,fence / railing,0.123,0.09
+R02A_Front.jpg,vehicle,0.8,0.514
+R02A_Front.jpg,person,1.117,0.719
+R02A_Front.jpg,pole,0.028,0.072
+R02A_Front.jpg,street light,0.014,0.009
+R02A_Front.jpg,signboard,0.217,0.142
+R02A_Front.jpg,other,0.011,0.007
+R02A_Front.jpg,traffic cone,0.033,0.021
+R02A_P1.jpg,sky,0.584,0.444
+R02A_P1.jpg,cloud,16.535,24.185
+R02A_P1.jpg,tree,25.676,20.403
+R02A_P1.jpg,palm,2.302,1.774
+R02A_P1.jpg,grass,2.492,1.61
+R02A_P1.jpg,bush / plant,0.368,0.235
+R02A_P1.jpg,earth / soil,1.449,0.941
+R02A_P1.jpg,road,38.251,42.053
+R02A_P1.jpg,footpath,1.347,0.888
+R02A_P1.jpg,building,6.52,4.216
+R02A_P1.jpg,wall,1.255,0.81
+R02A_P1.jpg,fence / railing,0.211,0.194
+R02A_P1.jpg,vehicle,0.614,0.513
+R02A_P1.jpg,person,1.069,0.695
+R02A_P1.jpg,pole,0.179,0.192
+R02A_P1.jpg,signboard,0.107,0.069
+R02A_P1.jpg,water,0.097,0.092
+R02A_P1.jpg,other,0.019,0.012
+R02A_P1.jpg,traffic cone,0.922,0.672
+R02A_P2.jpg,sky,0.26,0.217
+R02A_P2.jpg,cloud,15.618,22.977
+R02A_P2.jpg,tree,19.8,16.782
+R02A_P2.jpg,palm,0.133,0.087
+R02A_P2.jpg,grass,1.274,0.825
+R02A_P2.jpg,bush / plant,0.028,0.018
+R02A_P2.jpg,earth / soil,0.06,0.039
+R02A_P2.jpg,road,38.919,42.721
+R02A_P2.jpg,footpath,2.805,1.842
+R02A_P2.jpg,building,19.0,13.019
+R02A_P2.jpg,wall,0.929,0.599
+R02A_P2.jpg,fence / railing,0.073,0.11
+R02A_P2.jpg,vehicle,0.432,0.276
+R02A_P2.jpg,person,0.423,0.272
+R02A_P2.jpg,pole,0.147,0.101
+R02A_P2.jpg,street light,0.018,0.012
+R02A_P2.jpg,signboard,0.017,0.011
+R02A_P2.jpg,other,0.058,0.09
+R02A_P2.jpg,traffic cone,0.007,0.004
+R02A_P3.jpg,sky,0.092,0.081
+R02A_P3.jpg,cloud,9.378,11.785
+R02A_P3.jpg,tree,20.626,24.46
+R02A_P3.jpg,bush / plant,0.021,0.013
+R02A_P3.jpg,earth / soil,0.11,0.07
+R02A_P3.jpg,road,39.365,42.631
+R02A_P3.jpg,footpath,5.35,3.517
+R02A_P3.jpg,building,23.442,15.933
+R02A_P3.jpg,wall,0.023,0.015
+R02A_P3.jpg,fence / railing,0.183,0.504
+R02A_P3.jpg,vehicle,1.189,0.758
+R02A_P3.jpg,person,0.13,0.083
+R02A_P3.jpg,pole,0.063,0.131
+R02A_P3.jpg,signboard,0.007,0.004
+R02A_P3.jpg,other,0.014,0.009
+R02A_P4.jpg,sky,0.208,0.22
+R02A_P4.jpg,cloud,4.734,4.412
+R02A_P4.jpg,tree,24.639,31.179
+R02A_P4.jpg,bush / plant,0.087,0.056
+R02A_P4.jpg,road,40.686,43.787
+R02A_P4.jpg,footpath,2.123,1.391
+R02A_P4.jpg,building,22.239,15.346
+R02A_P4.jpg,wall,0.319,0.203
+R02A_P4.jpg,fence / railing,0.057,0.146
+R02A_P4.jpg,vehicle,4.433,2.853
+R02A_P4.jpg,person,0.23,0.147
+R02A_P4.jpg,pole,0.107,0.167
+R02A_P4.jpg,signboard,0.131,0.089
+R02A_P5.jpg,sky,1.906,3.262
+R02A_P5.jpg,cloud,5.218,4.868
+R02A_P5.jpg,tree,27.917,31.336
+R02A_P5.jpg,palm,2.374,1.702
+R02A_P5.jpg,grass,0.023,0.015
+R02A_P5.jpg,bush / plant,0.068,0.043
+R02A_P5.jpg,earth / soil,0.618,0.409
+R02A_P5.jpg,road,37.154,41.226
+R02A_P5.jpg,footpath,3.772,2.525
+R02A_P5.jpg,building,13.581,9.464
+R02A_P5.jpg,wall,3.172,2.047
+R02A_P5.jpg,fence / railing,0.026,0.233
+R02A_P5.jpg,vehicle,3.321,2.257
+R02A_P5.jpg,person,0.636,0.409
+R02A_P5.jpg,pole,0.151,0.153
+R02A_P5.jpg,street light,0.016,0.011
+R02A_P5.jpg,signboard,0.019,0.021
+R02A_P5.jpg,other,0.007,0.004
+R02A_P5.jpg,traffic cone,0.018,0.015
+R02A_T1.jpg,sky,1.681,5.194
+R02A_T1.jpg,cloud,18.519,23.37
+R02A_T1.jpg,tree,21.378,15.511
+R02A_T1.jpg,palm,2.886,2.331
+R02A_T1.jpg,grass,2.141,1.384
+R02A_T1.jpg,bush / plant,0.613,0.392
+R02A_T1.jpg,earth / soil,1.061,0.68
+R02A_T1.jpg,road,40.101,43.601
+R02A_T1.jpg,footpath,1.06,0.696
+R02A_T1.jpg,building,6.767,4.374
+R02A_T1.jpg,wall,1.212,0.783
+R02A_T1.jpg,fence / railing,0.656,0.421
+R02A_T1.jpg,vehicle,0.524,0.334
+R02A_T1.jpg,person,0.767,0.492
+R02A_T1.jpg,pole,0.175,0.129
+R02A_T1.jpg,signboard,0.064,0.041
+R02A_T1.jpg,water,0.034,0.023
+R02A_T1.jpg,other,0.04,0.026
+R02A_T1.jpg,traffic cone,0.321,0.218
+R02A_T3.jpg,sky,0.892,0.747
+R02A_T3.jpg,cloud,18.911,27.262
+R02A_T3.jpg,tree,18.479,13.68
+R02A_T3.jpg,palm,3.566,2.877
+R02A_T3.jpg,grass,1.291,0.829
+R02A_T3.jpg,bush / plant,0.341,0.218
+R02A_T3.jpg,earth / soil,0.244,0.156
+R02A_T3.jpg,road,40.123,43.609
+R02A_T3.jpg,footpath,2.711,1.778
+R02A_T3.jpg,building,9.531,6.313
+R02A_T3.jpg,wall,1.296,0.834
+R02A_T3.jpg,fence / railing,0.475,0.306
+R02A_T3.jpg,vehicle,1.652,1.065
+R02A_T3.jpg,person,0.127,0.081
+R02A_T3.jpg,pole,0.028,0.031
+R02A_T3.jpg,street light,0.057,0.037
+R02A_T3.jpg,signboard,0.04,0.025
+R02A_T3.jpg,water,0.005,0.003
+R02A_T3.jpg,other,0.193,0.123
+R02A_T3.jpg,traffic cone,0.04,0.026
+R02A_T4.jpg,sky,0.275,0.327
+R02A_T4.jpg,cloud,11.776,14.401
+R02A_T4.jpg,tree,21.855,24.044
+R02A_T4.jpg,palm,0.261,0.173
+R02A_T4.jpg,grass,3.834,2.731
+R02A_T4.jpg,bush / plant,0.315,0.204
+R02A_T4.jpg,earth / soil,1.98,1.47
+R02A_T4.jpg,road,30.512,34.244
+R02A_T4.jpg,footpath,3.504,2.649
+R02A_T4.jpg,building,16.718,11.533
+R02A_T4.jpg,wall,6.178,6.356
+R02A_T4.jpg,fence / railing,0.115,0.075
+R02A_T4.jpg,vehicle,1.769,1.132
+R02A_T4.jpg,person,0.027,0.017
+R02A_T4.jpg,pole,0.741,0.549
+R02A_T4.jpg,signboard,0.114,0.078
+R02A_T4.jpg,other,0.017,0.011
+R02A_T5.jpg,sky,0.183,0.212
+R02A_T5.jpg,cloud,10.632,17.486
+R02A_T5.jpg,tree,19.852,18.904
+R02A_T5.jpg,grass,0.01,0.006
+R02A_T5.jpg,road,41.184,43.433
+R02A_T5.jpg,footpath,2.737,1.77
+R02A_T5.jpg,building,22.639,15.509
+R02A_T5.jpg,wall,0.188,0.12
+R02A_T5.jpg,vehicle,1.775,1.134
+R02A_T5.jpg,person,0.158,0.101
+R02A_T5.jpg,pole,0.048,0.044
+R02A_T5.jpg,signboard,0.019,0.012
+R02A_T5.jpg,traffic cone,0.574,1.267
+R02A_T6.jpg,sky,0.064,0.055
+R02A_T6.jpg,cloud,10.329,19.312
+R02A_T6.jpg,tree,16.441,13.949
+R02A_T6.jpg,earth / soil,0.253,0.17
+R02A_T6.jpg,road,38.992,42.794
+R02A_T6.jpg,footpath,0.969,0.629
+R02A_T6.jpg,building,23.703,17.027
+R02A_T6.jpg,vehicle,8.971,5.875
+R02A_T6.jpg,person,0.222,0.142
+R02A_T6.jpg,pole,0.052,0.038
+R02A_T7.jpg,sky,0.448,0.392
+R02A_T7.jpg,cloud,4.605,4.91
+R02A_T7.jpg,tree,22.742,28.079
+R02A_T7.jpg,bush / plant,1.025,0.659
+R02A_T7.jpg,earth / soil,2.729,2.176
+R02A_T7.jpg,road,29.35,35.467
+R02A_T7.jpg,footpath,4.331,3.11
+R02A_T7.jpg,building,17.634,13.626
+R02A_T7.jpg,wall,7.493,5.003
+R02A_T7.jpg,vehicle,7.159,4.912
+R02A_T7.jpg,person,2.35,1.578
+R02A_T7.jpg,street light,0.005,0.004
+R02A_T7.jpg,other,0.129,0.085
+R03C_Back.jpg,sky,0.123,0.089
+R03C_Back.jpg,cloud,25.24,33.211
+R03C_Back.jpg,tree,21.378,14.598
+R03C_Back.jpg,palm,0.014,0.009
+R03C_Back.jpg,grass,0.026,0.017
+R03C_Back.jpg,bush / plant,0.534,0.342
+R03C_Back.jpg,earth / soil,0.425,0.273
+R03C_Back.jpg,road,44.214,46.165
+R03C_Back.jpg,footpath,0.804,0.52
+R03C_Back.jpg,building,3.184,2.043
+R03C_Back.jpg,wall,0.198,0.126
+R03C_Back.jpg,fence / railing,1.184,0.855
+R03C_Back.jpg,vehicle,2.109,1.346
+R03C_Back.jpg,person,0.318,0.204
+R03C_Back.jpg,pole,0.055,0.068
+R03C_Back.jpg,street light,0.042,0.036
+R03C_Back.jpg,signboard,0.082,0.053
+R03C_Back.jpg,other,0.07,0.045
+R03C_Front.jpg,sky,0.119,0.09
+R03C_Front.jpg,cloud,22.66,31.054
+R03C_Front.jpg,tree,16.019,11.189
+R03C_Front.jpg,grass,0.174,0.111
+R03C_Front.jpg,bush / plant,0.197,0.126
+R03C_Front.jpg,earth / soil,0.737,0.473
+R03C_Front.jpg,road,42.542,45.075
+R03C_Front.jpg,footpath,1.113,0.723
+R03C_Front.jpg,building,13.85,9.358
+R03C_Front.jpg,wall,0.155,0.099
+R03C_Front.jpg,fence / railing,0.02,0.15
+R03C_Front.jpg,vehicle,0.738,0.472
+R03C_Front.jpg,person,1.323,0.851
+R03C_Front.jpg,pole,0.046,0.029
+R03C_Front.jpg,street light,0.011,0.007
+R03C_Front.jpg,signboard,0.193,0.125
+R03C_Front.jpg,other,0.082,0.052
+R03C_Front.jpg,traffic cone,0.021,0.014
+R03C_P1.jpg,sky,0.165,0.123
+R03C_P1.jpg,cloud,25.425,32.56
+R03C_P1.jpg,tree,18.433,13.402
+R03C_P1.jpg,palm,0.014,0.01
+R03C_P1.jpg,grass,0.005,0.003
+R03C_P1.jpg,bush / plant,0.238,0.152
+R03C_P1.jpg,earth / soil,0.673,0.434
+R03C_P1.jpg,road,43.751,45.93
+R03C_P1.jpg,footpath,0.775,0.498
+R03C_P1.jpg,building,6.938,4.528
+R03C_P1.jpg,wall,0.307,0.196
+R03C_P1.jpg,fence / railing,0.307,0.257
+R03C_P1.jpg,vehicle,1.986,1.269
+R03C_P1.jpg,person,0.737,0.475
+R03C_P1.jpg,pole,0.047,0.037
+R03C_P1.jpg,street light,0.009,0.006
+R03C_P1.jpg,signboard,0.136,0.087
+R03C_P1.jpg,other,0.031,0.02
+R03C_P1.jpg,traffic cone,0.022,0.014
+R03D_Front.jpg,sky,0.112,0.083
+R03D_Front.jpg,cloud,25.289,33.243
+R03D_Front.jpg,tree,21.301,14.55
+R03D_Front.jpg,palm,0.011,0.007
+R03D_Front.jpg,grass,0.036,0.023
+R03D_Front.jpg,bush / plant,0.502,0.321
+R03D_Front.jpg,earth / soil,0.458,0.294
+R03D_Front.jpg,road,44.206,45.968
+R03D_Front.jpg,footpath,0.674,0.434
+R03D_Front.jpg,building,3.239,2.074
+R03D_Front.jpg,wall,0.354,0.226
+R03D_Front.jpg,fence / railing,1.06,0.889
+R03D_Front.jpg,vehicle,2.259,1.442
+R03D_Front.jpg,person,0.277,0.177
+R03D_Front.jpg,pole,0.064,0.16
+R03D_Front.jpg,street light,0.031,0.028
+R03D_Front.jpg,signboard,0.067,0.043
+R03D_Front.jpg,other,0.058,0.039
+R03D_P1.jpg,sky,0.127,0.092
+R03D_P1.jpg,cloud,25.324,33.286
+R03D_P1.jpg,tree,21.217,14.474
+R03D_P1.jpg,palm,0.029,0.021
+R03D_P1.jpg,grass,0.017,0.011
+R03D_P1.jpg,bush / plant,1.196,0.766
+R03D_P1.jpg,earth / soil,0.202,0.13
+R03D_P1.jpg,road,44.308,46.261
+R03D_P1.jpg,footpath,0.423,0.271
+R03D_P1.jpg,building,3.136,2.011
+R03D_P1.jpg,wall,0.284,0.181
+R03D_P1.jpg,fence / railing,0.542,0.434
+R03D_P1.jpg,vehicle,2.107,1.343
+R03D_P1.jpg,person,0.879,0.575
+R03D_P1.jpg,pole,0.054,0.037
+R03D_P1.jpg,street light,0.022,0.016
+R03D_P1.jpg,signboard,0.089,0.061
+R03D_P1.jpg,other,0.044,0.028
+R03D_T1.jpg,sky,1.437,1.33
+R03D_T1.jpg,cloud,21.148,29.42
+R03D_T1.jpg,tree,24.688,17.499
+R03D_T1.jpg,bush / plant,0.684,0.436
+R03D_T1.jpg,earth / soil,0.568,0.366
+R03D_T1.jpg,road,42.79,45.241
+R03D_T1.jpg,footpath,1.533,1.017
+R03D_T1.jpg,building,2.465,1.578
+R03D_T1.jpg,wall,1.378,0.881
+R03D_T1.jpg,fence / railing,0.35,0.227
+R03D_T1.jpg,vehicle,2.06,1.318
+R03D_T1.jpg,person,0.446,0.285
+R03D_T1.jpg,pole,0.068,0.15
+R03D_T1.jpg,street light,0.063,0.042
+R03D_T1.jpg,signboard,0.271,0.178
+R03D_T1.jpg,other,0.043,0.027
+R03D_T1.jpg,traffic cone,0.007,0.005
+R03D_T2.jpg,sky,0.389,0.497
+R03D_T2.jpg,cloud,8.656,13.041
+R03D_T2.jpg,tree,39.008,35.21
+R03D_T2.jpg,palm,0.006,0.005
+R03D_T2.jpg,grass,0.425,0.281
+R03D_T2.jpg,bush / plant,3.021,1.939
+R03D_T2.jpg,earth / soil,2.454,2.008
+R03D_T2.jpg,road,35.819,40.006
+R03D_T2.jpg,footpath,4.507,3.322
+R03D_T2.jpg,building,2.433,1.559
+R03D_T2.jpg,wall,0.156,0.1
+R03D_T2.jpg,fence / railing,1.489,0.955
+R03D_T2.jpg,vehicle,0.929,0.599
+R03D_T2.jpg,person,0.544,0.349
+R03D_T2.jpg,signboard,0.143,0.097
+R03D_T2.jpg,traffic cone,0.021,0.03
+R03D_T3.jpg,sky,0.449,0.406
+R03D_T3.jpg,cloud,10.712,14.679
+R03D_T3.jpg,tree,37.096,33.801
+R03D_T3.jpg,grass,1.034,0.683
+R03D_T3.jpg,bush / plant,2.115,1.358
+R03D_T3.jpg,earth / soil,1.239,0.814
+R03D_T3.jpg,road,40.548,43.845
+R03D_T3.jpg,footpath,0.333,0.215
+R03D_T3.jpg,building,2.868,1.833
+R03D_T3.jpg,wall,0.159,0.102
+R03D_T3.jpg,fence / railing,0.615,0.394
+R03D_T3.jpg,vehicle,1.349,0.862
+R03D_T3.jpg,person,0.208,0.133
+R03D_T3.jpg,pole,0.134,0.088
+R03D_T3.jpg,signboard,0.112,0.071
+R03D_T3.jpg,traffic cone,1.029,0.716
+R10A_Back.jpg,sky,0.08,0.067
+R10A_Back.jpg,cloud,22.276,28.746
+R10A_Back.jpg,tree,18.258,15.023
+R10A_Back.jpg,palm,0.323,0.221
+R10A_Back.jpg,grass,0.035,0.022
+R10A_Back.jpg,bush / plant,0.028,0.018
+R10A_Back.jpg,earth / soil,1.495,0.96
+R10A_Back.jpg,road,44.422,46.313
+R10A_Back.jpg,footpath,0.75,0.481
+R10A_Back.jpg,building,10.124,6.616
+R10A_Back.jpg,wall,0.684,0.437
+R10A_Back.jpg,fence / railing,0.171,0.166
+R10A_Back.jpg,vehicle,0.524,0.334
+R10A_Back.jpg,person,0.32,0.204
+R10A_Back.jpg,pole,0.25,0.223
+R10A_Back.jpg,street light,0.014,0.01
+R10A_Back.jpg,signboard,0.169,0.108
+R10A_Back.jpg,other,0.078,0.05
+R10A_Front.jpg,sky,0.531,0.408
+R10A_Front.jpg,cloud,13.642,22.121
+R10A_Front.jpg,tree,24.415,19.777
+R10A_Front.jpg,palm,1.722,1.164
+R10A_Front.jpg,grass,0.037,0.024
+R10A_Front.jpg,bush / plant,0.047,0.03
+R10A_Front.jpg,earth / soil,0.573,0.366
+R10A_Front.jpg,road,43.661,45.907
+R10A_Front.jpg,footpath,1.548,0.996
+R10A_Front.jpg,building,10.891,7.294
+R10A_Front.jpg,wall,1.312,0.839
+R10A_Front.jpg,fence / railing,0.06,0.075
+R10A_Front.jpg,vehicle,0.769,0.49
+R10A_Front.jpg,person,0.462,0.296
+R10A_Front.jpg,pole,0.056,0.037
+R10A_Front.jpg,street light,0.071,0.047
+R10A_Front.jpg,signboard,0.059,0.038
+R10A_Front.jpg,other,0.143,0.091
+R10A_P1.jpg,sky,0.226,0.34
+R10A_P1.jpg,cloud,9.308,10.289
+R10A_P1.jpg,tree,21.787,17.933
+R10A_P1.jpg,palm,0.494,0.342
+R10A_P1.jpg,grass,0.022,0.016
+R10A_P1.jpg,bush / plant,2.294,8.909
+R10A_P1.jpg,earth / soil,0.022,0.015
+R10A_P1.jpg,road,33.264,37.954
+R10A_P1.jpg,footpath,10.062,7.441
+R10A_P1.jpg,building,20.248,14.983
+R10A_P1.jpg,wall,0.541,0.348
+R10A_P1.jpg,fence / railing,0.038,0.252
+R10A_P1.jpg,vehicle,0.949,0.607
+R10A_P1.jpg,person,0.362,0.231
+R10A_P1.jpg,pole,0.188,0.201
+R10A_P1.jpg,street light,0.01,0.007
+R10A_P1.jpg,signboard,0.012,0.013
+R10A_P1.jpg,other,0.173,0.12
+R10A_P2.jpg,sky,0.184,0.185
+R10A_P2.jpg,cloud,3.515,6.445
+R10A_P2.jpg,tree,23.628,24.106
+R10A_P2.jpg,palm,0.021,0.014
+R10A_P2.jpg,grass,0.024,0.016
+R10A_P2.jpg,bush / plant,1.22,2.379
+R10A_P2.jpg,earth / soil,0.393,0.415
+R10A_P2.jpg,road,30.136,35.377
+R10A_P2.jpg,footpath,5.942,4.57
+R10A_P2.jpg,building,25.023,19.205
+R10A_P2.jpg,wall,0.323,0.207
+R10A_P2.jpg,fence / railing,0.131,0.32
+R10A_P2.jpg,vehicle,7.688,5.597
+R10A_P2.jpg,person,0.151,0.096
+R10A_P2.jpg,pole,0.086,0.062
+R10A_P2.jpg,street light,0.044,0.029
+R10A_P2.jpg,signboard,0.429,0.276
+R10A_P2.jpg,water,0.056,0.038
+R10A_P2.jpg,other,1.002,0.665
+R10A_P3.jpg,sky,0.382,0.282
+R10A_P3.jpg,cloud,4.383,8.597
+R10A_P3.jpg,tree,20.037,19.097
+R10A_P3.jpg,bush / plant,2.682,4.867
+R10A_P3.jpg,road,29.36,34.071
+R10A_P3.jpg,footpath,0.239,0.153
+R10A_P3.jpg,building,17.553,13.718
+R10A_P3.jpg,wall,2.42,1.772
+R10A_P3.jpg,fence / railing,0.033,0.021
+R10A_P3.jpg,vehicle,21.737,16.629
+R10A_P3.jpg,person,1.076,0.696
+R10A_P3.jpg,pole,0.037,0.028
+R10A_P3.jpg,street light,0.022,0.014
+R10A_P3.jpg,water,0.019,0.033
+R10A_P3.jpg,other,0.016,0.02
+R10A_P4.jpg,sky,0.165,0.186
+R10A_P4.jpg,cloud,7.741,7.803
+R10A_P4.jpg,tree,18.534,24.05
+R10A_P4.jpg,palm,0.095,0.061
+R10A_P4.jpg,grass,0.009,0.005
+R10A_P4.jpg,bush / plant,0.468,0.35
+R10A_P4.jpg,earth / soil,1.652,1.12
+R10A_P4.jpg,road,35.827,39.121
+R10A_P4.jpg,footpath,6.142,4.26
+R10A_P4.jpg,building,23.146,17.473
+R10A_P4.jpg,wall,4.044,2.755
+R10A_P4.jpg,fence / railing,0.056,0.097
+R10A_P4.jpg,vehicle,1.253,0.81
+R10A_P4.jpg,person,0.223,0.142
+R10A_P4.jpg,pole,0.008,0.005
+R10A_P4.jpg,street light,0.037,0.028
+R10A_P4.jpg,signboard,0.071,0.045
+R10A_P4.jpg,other,0.008,0.005
+R10A_P4.jpg,traffic cone,0.521,1.681
+R10A_T1.jpg,sky,2.314,9.118
+R10A_T1.jpg,cloud,17.336,17.007
+R10A_T1.jpg,tree,17.591,15.27
+R10A_T1.jpg,bush / plant,0.032,0.021
+R10A_T1.jpg,earth / soil,13.123,15.87
+R10A_T1.jpg,road,16.594,19.478
+R10A_T1.jpg,footpath,9.439,6.726
+R10A_T1.jpg,building,16.594,11.458
+R10A_T1.jpg,wall,5.532,3.959
+R10A_T1.jpg,vehicle,0.238,0.152
+R10A_T1.jpg,person,0.223,0.143
+R10A_T1.jpg,pole,0.403,0.388
+R10A_T1.jpg,street light,0.008,0.005
+R10A_T1.jpg,signboard,0.128,0.084
+R10A_T1.jpg,water,0.043,0.035
+R10A_T1.jpg,other,0.019,0.012
+R10A_T1.jpg,traffic cone,0.378,0.271
+R10A_T2.jpg,sky,1.484,5.989
+R10A_T2.jpg,cloud,21.463,24.426
+R10A_T2.jpg,tree,17.022,12.971
+R10A_T2.jpg,grass,0.013,0.008
+R10A_T2.jpg,bush / plant,0.079,0.05
+R10A_T2.jpg,earth / soil,0.831,0.534
+R10A_T2.jpg,road,42.031,44.719
+R10A_T2.jpg,footpath,1.798,1.215
+R10A_T2.jpg,building,11.466,7.531
+R10A_T2.jpg,wall,1.113,0.717
+R10A_T2.jpg,fence / railing,0.026,0.017
+R10A_T2.jpg,vehicle,0.266,0.17
+R10A_T2.jpg,person,2.037,1.354
+R10A_T2.jpg,pole,0.082,0.053
+R10A_T2.jpg,signboard,0.125,0.081
+R10A_T2.jpg,other,0.042,0.083
+R10A_T2.jpg,traffic cone,0.12,0.08
+R13A_Back.jpg,sky,0.086,0.064
+R13A_Back.jpg,cloud,23.027,30.604
+R13A_Back.jpg,tree,18.506,13.859
+R13A_Back.jpg,palm,0.501,0.357
+R13A_Back.jpg,grass,0.006,0.004
+R13A_Back.jpg,bush / plant,0.029,0.019
+R13A_Back.jpg,earth / soil,0.788,0.505
+R13A_Back.jpg,road,43.838,45.937
+R13A_Back.jpg,footpath,0.575,0.368
+R13A_Back.jpg,building,8.683,5.626
+R13A_Back.jpg,wall,0.42,0.268
+R13A_Back.jpg,fence / railing,0.271,0.255
+R13A_Back.jpg,vehicle,1.154,0.764
+R13A_Back.jpg,person,1.925,1.245
+R13A_Back.jpg,pole,0.096,0.065
+R13A_Back.jpg,signboard,0.089,0.057
+R13A_Back.jpg,other,0.007,0.005
+R13A_T1.jpg,sky,0.122,0.138
+R13A_T1.jpg,cloud,10.837,19.664
+R13A_T1.jpg,tree,29.753,24.098
+R13A_T1.jpg,palm,0.194,0.124
+R13A_T1.jpg,grass,0.555,0.355
+R13A_T1.jpg,bush / plant,0.14,0.089
+R13A_T1.jpg,earth / soil,1.573,1.041
+R13A_T1.jpg,road,40.609,43.813
+R13A_T1.jpg,footpath,1.499,0.991
+R13A_T1.jpg,building,11.085,7.251
+R13A_T1.jpg,fence / railing,0.288,0.185
+R13A_T1.jpg,vehicle,2.914,1.974
+R13A_T1.jpg,person,0.202,0.129
+R13A_T1.jpg,pole,0.084,0.055
+R13A_T1.jpg,other,0.143,0.092
+R13A_T2.jpg,sky,0.072,0.066
+R13A_T2.jpg,cloud,16.136,24.245
+R13A_T2.jpg,tree,23.605,18.924
+R13A_T2.jpg,grass,0.058,0.037
+R13A_T2.jpg,bush / plant,0.063,0.04
+R13A_T2.jpg,earth / soil,3.417,2.199
+R13A_T2.jpg,road,41.941,44.785
+R13A_T2.jpg,footpath,0.702,0.454
+R13A_T2.jpg,building,12.38,8.162
+R13A_T2.jpg,fence / railing,0.437,0.279
+R13A_T2.jpg,vehicle,0.618,0.396
+R13A_T2.jpg,person,0.19,0.121
+R13A_T2.jpg,pole,0.019,0.013
+R13A_T2.jpg,other,0.036,0.023
+R13A_T2.jpg,traffic cone,0.327,0.256
+R13A_T3.jpg,sky,0.272,0.227
+R13A_T3.jpg,cloud,16.286,24.947
+R13A_T3.jpg,tree,24.371,18.911
+R13A_T3.jpg,grass,3.16,2.129
+R13A_T3.jpg,bush / plant,0.213,0.137
+R13A_T3.jpg,earth / soil,1.793,1.187
+R13A_T3.jpg,road,33.455,38.525
+R13A_T3.jpg,footpath,3.345,2.717
+R13A_T3.jpg,building,8.941,5.807
+R13A_T3.jpg,wall,0.063,0.041
+R13A_T3.jpg,fence / railing,0.788,0.505
+R13A_T3.jpg,vehicle,6.925,4.605
+R13A_T3.jpg,person,0.098,0.062
+R13A_T3.jpg,pole,0.24,0.167
+R13A_T3.jpg,street light,0.027,0.018
+R13A_T3.jpg,other,0.02,0.013
+R13A_T4.jpg,sky,0.132,0.14
+R13A_T4.jpg,cloud,18.306,26.353
+R13A_T4.jpg,tree,22.89,17.855
+R13A_T4.jpg,grass,5.667,3.746
+R13A_T4.jpg,bush / plant,0.513,0.329
+R13A_T4.jpg,earth / soil,0.536,0.352
+R13A_T4.jpg,road,36.433,40.742
+R13A_T4.jpg,footpath,3.156,2.466
+R13A_T4.jpg,building,10.106,6.56
+R13A_T4.jpg,wall,0.01,0.007
+R13A_T4.jpg,fence / railing,0.422,0.27
+R13A_T4.jpg,vehicle,1.414,0.909
+R13A_T4.jpg,person,0.249,0.159
+R13A_T4.jpg,pole,0.133,0.088
+R13A_T4.jpg,street light,0.022,0.018
+R13A_T4.jpg,other,0.009,0.006

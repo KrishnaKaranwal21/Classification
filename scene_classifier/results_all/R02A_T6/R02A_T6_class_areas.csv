@@ -1,0 +1,11 @@
+image,class,sphere_pct,pano_pct
+R02A_T6.jpg,sky,0.064,0.055
+R02A_T6.jpg,cloud,10.329,19.312
+R02A_T6.jpg,tree,16.441,13.949
+R02A_T6.jpg,earth / soil,0.253,0.17
+R02A_T6.jpg,road,38.992,42.794
+R02A_T6.jpg,footpath,0.969,0.629
+R02A_T6.jpg,building,23.703,17.027
+R02A_T6.jpg,vehicle,8.971,5.875
+R02A_T6.jpg,person,0.222,0.142
+R02A_T6.jpg,pole,0.052,0.038

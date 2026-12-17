@@ -1,0 +1,214 @@
+image,item,count
+R02A_Back.jpg,roadside trees counted,15
+R02A_Back.jpg,trees far (not counted),6
+R02A_Back.jpg,trees off the road / shrubs (not counted),7
+R02A_Back.jpg,road_sign,2
+R02A_Back.jpg,street_light,4
+R02A_Back.jpg,objects ignored (inside / short lamps),5
+R02A_Front.jpg,roadside trees counted,10
+R02A_Front.jpg,trees far (not counted),11
+R02A_Front.jpg,trees off the road / shrubs (not counted),2
+R02A_Front.jpg,road_sign,2
+R02A_Front.jpg,street_light,3
+R02A_Front.jpg,traffic_cone,3
+R02A_Front.jpg,objects ignored (inside / short lamps),6
+R02A_P1.jpg,roadside trees counted,19
+R02A_P1.jpg,trees far (not counted),8
+R02A_P1.jpg,trees off the road / shrubs (not counted),3
+R02A_P1.jpg,road_sign,4
+R02A_P1.jpg,street_light,3
+R02A_P1.jpg,traffic_cone,6
+R02A_P1.jpg,objects ignored (inside / short lamps),6
+R02A_P2.jpg,roadside trees counted,13
+R02A_P2.jpg,trees far (not counted),6
+R02A_P2.jpg,trees off the road / shrubs (not counted),5
+R02A_P2.jpg,road_sign,2
+R02A_P2.jpg,street_light,5
+R02A_P2.jpg,traffic_cone,1
+R02A_P2.jpg,objects ignored (inside / short lamps),7
+R02A_P3.jpg,roadside trees counted,11
+R02A_P3.jpg,trees far (not counted),11
+R02A_P3.jpg,trees off the road / shrubs (not counted),1
+R02A_P3.jpg,road_sign,2
+R02A_P3.jpg,street_light,2
+R02A_P3.jpg,objects ignored (inside / short lamps),11
+R02A_P4.jpg,roadside trees counted,12
+R02A_P4.jpg,trees far (not counted),3
+R02A_P4.jpg,trees off the road / shrubs (not counted),3
+R02A_P4.jpg,road_sign,1
+R02A_P4.jpg,street_light,3
+R02A_P4.jpg,objects ignored (inside / short lamps),8
+R02A_P5.jpg,roadside trees counted,17
+R02A_P5.jpg,trees far (not counted),8
+R02A_P5.jpg,trees off the road / shrubs (not counted),6
+R02A_P5.jpg,road_sign,2
+R02A_P5.jpg,street_light,2
+R02A_P5.jpg,traffic_cone,1
+R02A_P5.jpg,objects ignored (inside / short lamps),11
+R02A_T1.jpg,roadside trees counted,15
+R02A_T1.jpg,trees far (not counted),9
+R02A_T1.jpg,trees off the road / shrubs (not counted),1
+R02A_T1.jpg,road_sign,2
+R02A_T1.jpg,street_light,2
+R02A_T1.jpg,traffic_cone,2
+R02A_T1.jpg,objects ignored (inside / short lamps),11
+R02A_T3.jpg,roadside trees counted,10
+R02A_T3.jpg,trees far (not counted),4
+R02A_T3.jpg,trees off the road / shrubs (not counted),3
+R02A_T3.jpg,road_sign,2
+R02A_T3.jpg,street_light,4
+R02A_T3.jpg,traffic_cone,2
+R02A_T3.jpg,objects ignored (inside / short lamps),10
+R02A_T4.jpg,roadside trees counted,7
+R02A_T4.jpg,trees far (not counted),7
+R02A_T4.jpg,trees off the road / shrubs (not counted),2
+R02A_T4.jpg,road_sign,4
+R02A_T4.jpg,street_light,3
+R02A_T4.jpg,traffic_cone,1
+R02A_T4.jpg,objects ignored (inside / short lamps),11
+R02A_T5.jpg,roadside trees counted,7
+R02A_T5.jpg,trees far (not counted),8
+R02A_T5.jpg,trees off the road / shrubs (not counted),4
+R02A_T5.jpg,road_sign,2
+R02A_T5.jpg,street_light,1
+R02A_T5.jpg,objects ignored (inside / short lamps),8
+R02A_T6.jpg,roadside trees counted,8
+R02A_T6.jpg,trees far (not counted),6
+R02A_T6.jpg,trees off the road / shrubs (not counted),4
+R02A_T6.jpg,road_sign,1
+R02A_T6.jpg,street_light,1
+R02A_T6.jpg,objects ignored (inside / short lamps),6
+R02A_T7.jpg,roadside trees counted,20
+R02A_T7.jpg,trees far (not counted),4
+R02A_T7.jpg,trees off the road / shrubs (not counted),8
+R02A_T7.jpg,road_sign,3
+R02A_T7.jpg,objects ignored (inside / short lamps),8
+R03C_Back.jpg,roadside trees counted,12
+R03C_Back.jpg,trees far (not counted),4
+R03C_Back.jpg,trees off the road / shrubs (not counted),1
+R03C_Back.jpg,road_sign,2
+R03C_Back.jpg,street_light,6
+R03C_Back.jpg,objects ignored (inside / short lamps),3
+R03C_Front.jpg,roadside trees counted,11
+R03C_Front.jpg,trees far (not counted),10
+R03C_Front.jpg,trees off the road / shrubs (not counted),1
+R03C_Front.jpg,road_sign,3
+R03C_Front.jpg,street_light,4
+R03C_Front.jpg,traffic_cone,1
+R03C_Front.jpg,objects ignored (inside / short lamps),4
+R03C_P1.jpg,roadside trees counted,7
+R03C_P1.jpg,trees far (not counted),9
+R03C_P1.jpg,trees off the road / shrubs (not counted),2
+R03C_P1.jpg,road_sign,6
+R03C_P1.jpg,street_light,3
+R03C_P1.jpg,traffic_cone,5
+R03C_P1.jpg,objects ignored (inside / short lamps),6
+R03D_Front.jpg,roadside trees counted,12
+R03D_Front.jpg,trees far (not counted),5
+R03D_Front.jpg,trees off the road / shrubs (not counted),2
+R03D_Front.jpg,road_sign,4
+R03D_Front.jpg,street_light,4
+R03D_Front.jpg,objects ignored (inside / short lamps),4
+R03D_P1.jpg,roadside trees counted,13
+R03D_P1.jpg,trees far (not counted),6
+R03D_P1.jpg,trees off the road / shrubs (not counted),1
+R03D_P1.jpg,road_sign,6
+R03D_P1.jpg,street_light,6
+R03D_P1.jpg,objects ignored (inside / short lamps),3
+R03D_T1.jpg,roadside trees counted,12
+R03D_T1.jpg,trees far (not counted),4
+R03D_T1.jpg,trees off the road / shrubs (not counted),1
+R03D_T1.jpg,road_sign,4
+R03D_T1.jpg,street_light,2
+R03D_T1.jpg,objects ignored (inside / short lamps),6
+R03D_T2.jpg,roadside trees counted,14
+R03D_T2.jpg,trees far (not counted),3
+R03D_T2.jpg,trees off the road / shrubs (not counted),1
+R03D_T2.jpg,road_sign,6
+R03D_T2.jpg,street_light,2
+R03D_T2.jpg,traffic_cone,1
+R03D_T2.jpg,objects ignored (inside / short lamps),3
+R03D_T3.jpg,roadside trees counted,14
+R03D_T3.jpg,trees far (not counted),7
+R03D_T3.jpg,trees off the road / shrubs (not counted),1
+R03D_T3.jpg,road_sign,6
+R03D_T3.jpg,street_light,1
+R03D_T3.jpg,traffic_cone,2
+R03D_T3.jpg,objects ignored (inside / short lamps),7
+R10A_Back.jpg,roadside trees counted,8
+R10A_Back.jpg,trees far (not counted),8
+R10A_Back.jpg,trees off the road / shrubs (not counted),3
+R10A_Back.jpg,road_sign,3
+R10A_Back.jpg,street_light,4
+R10A_Back.jpg,objects ignored (inside / short lamps),3
+R10A_Front.jpg,roadside trees counted,9
+R10A_Front.jpg,trees far (not counted),12
+R10A_Front.jpg,trees off the road / shrubs (not counted),10
+R10A_Front.jpg,road_sign,1
+R10A_Front.jpg,street_light,5
+R10A_Front.jpg,objects ignored (inside / short lamps),5
+R10A_P1.jpg,roadside trees counted,8
+R10A_P1.jpg,trees far (not counted),13
+R10A_P1.jpg,trees off the road / shrubs (not counted),2
+R10A_P1.jpg,road_sign,2
+R10A_P1.jpg,street_light,4
+R10A_P1.jpg,objects ignored (inside / short lamps),10
+R10A_P2.jpg,roadside trees counted,12
+R10A_P2.jpg,trees far (not counted),8
+R10A_P2.jpg,trees off the road / shrubs (not counted),3
+R10A_P2.jpg,road_sign,2
+R10A_P2.jpg,street_light,5
+R10A_P2.jpg,objects ignored (inside / short lamps),5
+R10A_P3.jpg,roadside trees counted,9
+R10A_P3.jpg,trees far (not counted),6
+R10A_P3.jpg,trees off the road / shrubs (not counted),1
+R10A_P3.jpg,road_sign,5
+R10A_P3.jpg,street_light,5
+R10A_P3.jpg,objects ignored (inside / short lamps),5
+R10A_P4.jpg,roadside trees counted,10
+R10A_P4.jpg,trees far (not counted),11
+R10A_P4.jpg,trees off the road / shrubs (not counted),7
+R10A_P4.jpg,road_sign,5
+R10A_P4.jpg,street_light,2
+R10A_P4.jpg,objects ignored (inside / short lamps),6
+R10A_T1.jpg,roadside trees counted,7
+R10A_T1.jpg,trees far (not counted),11
+R10A_T1.jpg,trees off the road / shrubs (not counted),1
+R10A_T1.jpg,road_sign,4
+R10A_T1.jpg,street_light,3
+R10A_T1.jpg,objects ignored (inside / short lamps),8
+R10A_T2.jpg,roadside trees counted,9
+R10A_T2.jpg,trees far (not counted),10
+R10A_T2.jpg,trees off the road / shrubs (not counted),1
+R10A_T2.jpg,road_sign,4
+R10A_T2.jpg,street_light,2
+R10A_T2.jpg,objects ignored (inside / short lamps),8
+R13A_Back.jpg,roadside trees counted,12
+R13A_Back.jpg,trees far (not counted),11
+R13A_Back.jpg,trees off the road / shrubs (not counted),1
+R13A_Back.jpg,road_sign,2
+R13A_Back.jpg,street_light,4
+R13A_Back.jpg,objects ignored (inside / short lamps),4
+R13A_T1.jpg,roadside trees counted,13
+R13A_T1.jpg,trees far (not counted),4
+R13A_T1.jpg,trees off the road / shrubs (not counted),1
+R13A_T1.jpg,road_sign,2
+R13A_T1.jpg,street_light,2
+R13A_T1.jpg,objects ignored (inside / short lamps),3
+R13A_T2.jpg,roadside trees counted,15
+R13A_T2.jpg,trees far (not counted),6
+R13A_T2.jpg,trees off the road / shrubs (not counted),3
+R13A_T2.jpg,road_sign,3
+R13A_T2.jpg,street_light,3
+R13A_T2.jpg,objects ignored (inside / short lamps),5
+R13A_T3.jpg,roadside trees counted,15
+R13A_T3.jpg,trees far (not counted),8
+R13A_T3.jpg,trees off the road / shrubs (not counted),6
+R13A_T3.jpg,road_sign,2
+R13A_T3.jpg,street_light,3
+R13A_T3.jpg,objects ignored (inside / short lamps),5
+R13A_T4.jpg,roadside trees counted,19
+R13A_T4.jpg,trees far (not counted),6
+R13A_T4.jpg,trees off the road / shrubs (not counted),3
+R13A_T4.jpg,street_light,3
+R13A_T4.jpg,objects ignored (inside / short lamps),5

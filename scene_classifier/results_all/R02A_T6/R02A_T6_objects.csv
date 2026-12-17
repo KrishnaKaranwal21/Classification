@@ -1,0 +1,9 @@
+image,obj_id,class,counted,reason,height_m,conf,azimuth_deg,elevation_deg,foot_el_deg,dist_m,n_views,seen_in,pano_x,pano_y
+R02A_T6.jpg,S01,road_sign,1,,1.0,0.32,-71.0,-9.3,-12.6,8.9,1,y-45_p25,1240,1129
+R02A_T6.jpg,I01,road_sign,0,not_roadside,,0.32,16.0,8.7,7.5,,1,y0_p25,2229,924
+R02A_T6.jpg,I02,street_light,0,not_roadside,14.3,0.35,-143.4,20.4,-13.1,8.6,1,y-135_p25,416,791
+R02A_T6.jpg,I03,street_light,0,not_roadside,,0.44,-53.1,19.4,1.5,,6,y-45_p25;y-45_p0;y-90_p0;y-90_p25;y-90_p0;y0_p25,1443,803
+R02A_T6.jpg,I04,street_light,0,short_lamp,,0.32,-41.2,5.1,3.4,,1,y0_p0,1579,965
+R02A_T6.jpg,I05,street_light,0,not_roadside,79.5,0.34,47.0,17.4,-1.1,104.3,1,y45_p25,2582,825
+R02A_T6.jpg,L01,street_light,1,,168.1,0.43,148.3,11.5,-0.3,372.5,5,y135_p25;y135_p0;y-180_p0;y-180_p25;y135_p25,3735,893
+R02A_T6.jpg,I06,traffic_cone,0,not_orange,,0.51,138.8,0.5,-0.1,,3,y-180_p0;y-180_p25;y135_p0,3627,1018

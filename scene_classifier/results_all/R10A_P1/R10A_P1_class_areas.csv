@@ -1,0 +1,19 @@
+image,class,sphere_pct,pano_pct
+R10A_P1.jpg,sky,0.226,0.34
+R10A_P1.jpg,cloud,9.308,10.289
+R10A_P1.jpg,tree,21.787,17.933
+R10A_P1.jpg,palm,0.494,0.342
+R10A_P1.jpg,grass,0.022,0.016
+R10A_P1.jpg,bush / plant,2.294,8.909
+R10A_P1.jpg,earth / soil,0.022,0.015
+R10A_P1.jpg,road,33.264,37.954
+R10A_P1.jpg,footpath,10.062,7.441
+R10A_P1.jpg,building,20.248,14.983
+R10A_P1.jpg,wall,0.541,0.348
+R10A_P1.jpg,fence / railing,0.038,0.252
+R10A_P1.jpg,vehicle,0.949,0.607
+R10A_P1.jpg,person,0.362,0.231
+R10A_P1.jpg,pole,0.188,0.201
+R10A_P1.jpg,street light,0.01,0.007
+R10A_P1.jpg,signboard,0.012,0.013
+R10A_P1.jpg,other,0.173,0.12

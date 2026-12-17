@@ -1,0 +1,23 @@
+# environment / caches
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# model weights (too big for GitHub; SegFormer / Grounding-DINO / SAM 2 download from HuggingFace)
+*.pt
+weights/
+
+# raw panoramas (11968x5984, ~35 MB each) - kept locally, see HANDOFF.md
+*.jpg.lnk
+T1.jpg
+scene_classifier/all_photos/
+scene_classifier/test_photos/
+
+# old / bulky outputs
+results/
+results_test/
+scene_classifier/results/
+scene_classifier/results_all/*/views/
+scene_classifier/results_all/*/canopy_debug/
+*.npy

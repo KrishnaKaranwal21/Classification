@@ -1,0 +1,20 @@
+0	sky
+1	cloud
+2	tree
+3	palm
+4	grass
+5	bush / plant
+6	earth / soil
+7	road
+8	footpath
+9	building
+10	wall
+11	fence / railing
+12	vehicle
+13	person
+14	pole
+15	street light
+16	signboard
+17	water
+18	other
+19	traffic cone

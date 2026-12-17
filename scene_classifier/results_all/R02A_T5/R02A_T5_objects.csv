@@ -1,0 +1,12 @@
+image,obj_id,class,counted,reason,height_m,conf,azimuth_deg,elevation_deg,foot_el_deg,dist_m,n_views,seen_in,pano_x,pano_y
+R02A_T5.jpg,I01,road_sign,0,not_roadside,1.7,0.31,-126.3,-0.7,-1.4,84.1,1,y-90_p25,611,1031
+R02A_T5.jpg,S01,road_sign,1,,0.7,0.41,-41.2,-8.2,-10.2,11.2,3,y-45_p25;y0_p0;y-45_p0,1579,1117
+R02A_T5.jpg,S02,road_sign,1,,,0.32,43.5,6.5,5.5,,1,y45_p25,2542,949
+R02A_T5.jpg,I02,road_sign,0,not_roadside,,0.31,135.7,3.6,2.8,,1,y-180_p0,3591,983
+R02A_T5.jpg,I03,street_light,0,short_lamp,5.9,0.3,-117.3,1.5,-2.3,49.2,1,y-90_p0,713,1007
+R02A_T5.jpg,I04,street_light,0,short_lamp,5.9,0.33,-111.8,2.5,-4.4,25.8,1,y-90_p0,775,995
+R02A_T5.jpg,L01,street_light,1,,16.2,0.45,-43.4,24.8,-15.9,7.0,4,y-45_p25;y-45_p0;y-90_p25;y-90_p25,1554,741
+R02A_T5.jpg,I05,street_light,0,short_lamp,,0.43,43.2,9.9,2.3,,8,y0_p25;y45_p0;y0_p0;y0_p0;y45_p25;y90_p25;y45_p25;y45_p25,2539,911
+R02A_T5.jpg,I06,street_light,0,short_lamp,,0.31,52.7,4.3,1.7,,2,y90_p0;y90_p25,2647,975
+R02A_T5.jpg,I07,traffic_cone,0,not_orange,0.8,0.56,-124.5,-2.0,-2.5,45.7,6,y-90_p25;y-135_p-45;y-135_p25;y-135_p0;y-90_p0;y-90_p-45,631,1046
+R02A_T5.jpg,I08,traffic_cone,0,not_orange,1.2,0.4,14.1,-71.4,-76.2,0.5,1,y-45_p-45,2208,1836

@@ -1,0 +1,9 @@
+image,obj_id,class,counted,reason,height_m,conf,azimuth_deg,elevation_deg,foot_el_deg,dist_m,n_views,seen_in,pano_x,pano_y
+R13A_T4.jpg,I01,road_sign,0,not_roadside,,0.35,-16.0,29.3,27.8,,2,y-45_p0;y0_p0,1866,690
+R13A_T4.jpg,I02,road_sign,0,not_roadside,,0.34,39.6,9.6,9.0,,3,y0_p25;y45_p25;y0_p25,2498,914
+R13A_T4.jpg,I03,road_sign,0,not_roadside,,0.42,43.1,7.2,6.1,,6,y45_p25;y45_p0;y0_p25;y90_p0;y90_p25;y90_p25,2538,942
+R13A_T4.jpg,I04,street_light,0,short_lamp,1.7,0.35,-141.7,-5.1,-8.8,12.9,1,y-135_p0,435,1081
+R13A_T4.jpg,L01,street_light,1,,13.4,0.44,-61.9,3.8,-1.5,79.0,6,y-45_p0;y-90_p0;y-90_p25;y-45_p25;y-45_p25;y-45_p0,1343,980
+R13A_T4.jpg,I05,street_light,0,not_roadside,,0.31,-37.4,13.2,11.4,,1,y0_p25,1622,873
+R13A_T4.jpg,L02,street_light,1,,32.2,0.37,55.0,12.1,-1.7,66.8,3,y45_p0;y45_p25;y45_p0,2673,886
+R13A_T4.jpg,L03,street_light,1,,16.2,0.48,125.1,19.2,-8.7,13.1,6,y135_p25;y90_p25;y90_p0;y135_p0;y-180_p25;y90_p0,3471,805

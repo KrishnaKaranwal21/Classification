@@ -1,0 +1,14 @@
+image,class,sphere_pct,pano_pct
+R02A_T7.jpg,sky,0.448,0.392
+R02A_T7.jpg,cloud,4.605,4.91
+R02A_T7.jpg,tree,22.742,28.079
+R02A_T7.jpg,bush / plant,1.025,0.659
+R02A_T7.jpg,earth / soil,2.729,2.176
+R02A_T7.jpg,road,29.35,35.467
+R02A_T7.jpg,footpath,4.331,3.11
+R02A_T7.jpg,building,17.634,13.626
+R02A_T7.jpg,wall,7.493,5.003
+R02A_T7.jpg,vehicle,7.159,4.912
+R02A_T7.jpg,person,2.35,1.578
+R02A_T7.jpg,street light,0.005,0.004
+R02A_T7.jpg,other,0.129,0.085

@@ -1,0 +1,13 @@
+image,obj_id,class,counted,reason,height_m,conf,azimuth_deg,elevation_deg,foot_el_deg,dist_m,n_views,seen_in,pano_x,pano_y
+R03C_Front.jpg,S01,road_sign,1,,3.1,0.35,-93.1,-0.4,-2.7,42.7,2,y-135_p0;y-135_p0,988,1028
+R03C_Front.jpg,S02,road_sign,1,,2.5,0.42,-28.9,-3.1,-8.3,13.7,9,y0_p25;y0_p0;y0_p25;y-45_p0;y-45_p0;y0_p25;y0_p0;y-45_p25;y-45_p25,1719,1059
+R03C_Front.jpg,S03,road_sign,1,,3.3,0.42,22.5,-0.8,-6.5,17.7,5,y45_p0;y45_p25;y45_p0;y45_p25;y0_p0,2303,1033
+R03C_Front.jpg,I01,road_sign,0,not_roadside,,0.36,121.5,17.4,12.8,,4,y90_p0;y135_p0;y90_p25;y135_p25,3430,826
+R03C_Front.jpg,L01,street_light,1,,6.9,0.43,-119.4,8.8,-10.5,10.8,4,y-135_p0;y-90_p0;y-135_p25;y-90_p25,689,923
+R03C_Front.jpg,I02,street_light,0,short_lamp,,0.38,-78.7,7.9,7.0,,2,y-45_p0;y-45_p25,1152,934
+R03C_Front.jpg,L02,street_light,1,,8.3,0.38,-53.9,6.9,-7.4,15.3,4,y-90_p25;y-45_p25;y-45_p0;y-90_p0,1434,945
+R03C_Front.jpg,L03,street_light,1,,8.9,0.35,-16.4,6.8,-4.9,23.4,1,y0_p0,1861,946
+R03C_Front.jpg,I03,street_light,0,not_roadside,,0.35,0.9,2.9,1.1,,1,y45_p0,2058,991
+R03C_Front.jpg,L04,street_light,1,,7.9,0.33,39.3,4.3,-3.8,29.9,1,y45_p0,2495,975
+R03C_Front.jpg,I04,street_light,0,short_lamp,,0.39,93.5,3.5,1.8,,3,y135_p0;y135_p0;y135_p25,3111,984
+R03C_Front.jpg,K01,traffic_cone,1,,1.1,0.67,1.8,-6.0,-8.7,13.0,9,y0_p0;y0_p25;y45_p0;y0_p25;y0_p-45;y0_p0;y45_p0;y0_p-45;y0_p-45,2068,1092

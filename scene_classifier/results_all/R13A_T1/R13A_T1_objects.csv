@@ -1,0 +1,8 @@
+image,obj_id,class,counted,reason,height_m,conf,azimuth_deg,elevation_deg,foot_el_deg,dist_m,n_views,seen_in,pano_x,pano_y
+R13A_T1.jpg,S01,road_sign,1,,0.6,0.34,-150.9,-10.4,-12.4,9.1,1,y-180_p25,331,1142
+R13A_T1.jpg,S02,road_sign,1,,,0.32,84.3,1.3,0.1,,2,y45_p0;y45_p0,3007,1009
+R13A_T1.jpg,I01,street_light,0,short_lamp,2.3,0.31,-85.7,-1.1,-2.8,41.4,1,y-45_p25,1072,1036
+R13A_T1.jpg,I02,street_light,0,short_lamp,4.3,0.37,-79.1,0.4,-3.3,34.7,2,y-45_p0;y-45_p25,1148,1019
+R13A_T1.jpg,L01,street_light,1,,13.4,0.38,-35.2,10.4,-5.1,22.2,3,y0_p25;y0_p25;y0_p0,1647,905
+R13A_T1.jpg,I03,street_light,0,short_lamp,,0.35,86.5,2.8,1.0,,2,y45_p0;y45_p25,3032,992
+R13A_T1.jpg,L02,street_light,1,,16.2,0.42,102.6,26.0,-4.5,25.3,5,y135_p25;y90_p25;y135_p0;y90_p0;y135_p25,3215,728

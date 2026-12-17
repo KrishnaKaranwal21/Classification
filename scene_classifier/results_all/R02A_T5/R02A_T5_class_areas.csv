@@ -1,0 +1,14 @@
+image,class,sphere_pct,pano_pct
+R02A_T5.jpg,sky,0.183,0.212
+R02A_T5.jpg,cloud,10.632,17.486
+R02A_T5.jpg,tree,19.852,18.904
+R02A_T5.jpg,grass,0.01,0.006
+R02A_T5.jpg,road,41.184,43.433
+R02A_T5.jpg,footpath,2.737,1.77
+R02A_T5.jpg,building,22.639,15.509
+R02A_T5.jpg,wall,0.188,0.12
+R02A_T5.jpg,vehicle,1.775,1.134
+R02A_T5.jpg,person,0.158,0.101
+R02A_T5.jpg,pole,0.048,0.044
+R02A_T5.jpg,signboard,0.019,0.012
+R02A_T5.jpg,traffic cone,0.574,1.267

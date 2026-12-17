@@ -1,0 +1,12 @@
+image,obj_id,class,counted,reason,height_m,conf,azimuth_deg,elevation_deg,foot_el_deg,dist_m,n_views,seen_in,pano_x,pano_y
+R13A_T2.jpg,S01,road_sign,1,,1.4,0.33,-110.8,-1.2,-1.8,63.6,2,y-135_p0;y-135_p0,787,1037
+R13A_T2.jpg,S02,road_sign,1,,5.8,0.34,-102.0,0.3,-0.4,289.7,1,y-90_p0,887,1020
+R13A_T2.jpg,S03,road_sign,1,,1.3,0.31,-13.9,-1.1,-1.7,66.8,1,y-45_p25,1889,1036
+R13A_T2.jpg,I01,road_sign,0,not_roadside,,0.33,27.4,3.7,2.9,,2,y45_p25;y45_p25,2359,981
+R13A_T2.jpg,I02,road_sign,0,not_roadside,,0.31,85.3,3.6,3.1,,1,y90_p25,3018,982
+R13A_T2.jpg,I03,road_sign,0,not_roadside,,0.36,113.9,7.5,6.6,,3,y135_p0;y135_p0;y135_p25,3343,938
+R13A_T2.jpg,I04,street_light,0,short_lamp,2.1,0.41,-105.2,-0.7,-1.7,66.8,2,y-135_p0;y-135_p25,851,1032
+R13A_T2.jpg,L01,street_light,1,,10.6,0.47,-76.9,12.7,-6.8,16.7,6,y-45_p0;y-90_p0;y-90_p25;y-90_p25;y-45_p25;y-45_p25,1172,879
+R13A_T2.jpg,L02,street_light,1,,8.8,0.32,-28.5,2.9,-2.7,42.7,1,y0_p0,1723,990
+R13A_T2.jpg,L03,street_light,1,,38.4,0.4,81.3,3.1,-0.3,372.5,3,y45_p25;y90_p0;y45_p0,2973,988
+R13A_T2.jpg,I05,traffic_cone,0,not_orange,1.5,0.41,59.5,-30.5,-48.6,1.8,1,y90_p-45,2724,1371

@@ -1,0 +1,10 @@
+torch==2.15.0
+transformers==5.27.0
+ultralytics==8.4.233
+py360convert==1.0.4
+opencv-python-headless==5.1.0.95
+scipy==1.18.1
+pillow==13.0.0
+numpy==2.5.5
+scikit-image==0.26.0
+truststore==0.10.5

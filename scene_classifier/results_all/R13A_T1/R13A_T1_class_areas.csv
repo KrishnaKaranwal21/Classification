@@ -1,0 +1,16 @@
+image,class,sphere_pct,pano_pct
+R13A_T1.jpg,sky,0.122,0.138
+R13A_T1.jpg,cloud,10.837,19.664
+R13A_T1.jpg,tree,29.753,24.098
+R13A_T1.jpg,palm,0.194,0.124
+R13A_T1.jpg,grass,0.555,0.355
+R13A_T1.jpg,bush / plant,0.14,0.089
+R13A_T1.jpg,earth / soil,1.573,1.041
+R13A_T1.jpg,road,40.609,43.813
+R13A_T1.jpg,footpath,1.499,0.991
+R13A_T1.jpg,building,11.085,7.251
+R13A_T1.jpg,fence / railing,0.288,0.185
+R13A_T1.jpg,vehicle,2.914,1.974
+R13A_T1.jpg,person,0.202,0.129
+R13A_T1.jpg,pole,0.084,0.055
+R13A_T1.jpg,other,0.143,0.092
