@@ -19,7 +19,7 @@ Models (SegFormer-B5 ADE, Grounding-DINO tiny, SAM 2.1 tiny) are downloaded from
 
 ```bash
 cd scene_classifier
-../venv/bin/python classify_scene.py --input <folder of panoramas> --output results_all
+../venv/bin/python classify_scene.py --input ../photos --output results_all
 ```
 
-The raw panoramas (34 photos, about 35 MB each) are **not** in this repo. They live locally in `~/Documents/Projects/Digital Twin/Panorama/<road>/…`.
+`photos/` holds all 34 panoramas: roads R02A, R03C, R03D, R10A and R13A, with `_T*` for tree spots, `_P*` for lamp spots and `_Front`/`_Back` for road shots. There is also `T1_test.jpg`, the first test photo. They were resized from the 11968×5984 originals to **8192×4096** (JPEG quality 90, EXIF kept) so they fit on GitHub. The pipeline works at 4096×2048 and cuts views at about 5100 px across, so it gives practically the same results on these copies. The full-size originals stay on the owner's machine.

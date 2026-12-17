@@ -25,7 +25,8 @@ so check every image before claiming a change is an improvement.
 |---|---|
 | `scene_classifier/classify_scene.py` | the whole pipeline (single script) |
 | `detect_street_objects.py` (parent folder) | older pipeline; **imported for helpers only** (`PanoGrid`, `Segmenter`, `split_panorama`, `stitch_map`, `view_axes`, `smooth_view_seams`, `iou`, `view_point_to_pano`). Do not edit it. |
-| `scene_classifier/all_photos/` | symlinks to the 34 photos in `~/Documents/Projects/Digital Twin/Panorama/<road>/{Trees,Street Lamps,Road}/*.jpg` |
+| `photos/` | the 34 panoramas (+ `T1_test.jpg`) at 8192×4096; **use these as input** |
+| `scene_classifier/all_photos/` | (local only) symlinks to the full-size originals |
 | `scene_classifier/results_all/` | latest run: one folder per photo + combined CSVs |
 | `scene_classifier/results_all/compare_trees_objects/` | all 34 `*_trees_objects_pano.jpg` for side-by-side review |
 | `scene_classifier/results/` | older single-photo test outputs (T1, test_photos), can be deleted |
@@ -38,8 +39,8 @@ GitHub: https://github.com/KrishnaKaranwal21/Classification
 **Not in the repo** (too big, or machine-specific):
 - `venv/`: recreate it with `pip install -r requirements.txt`.
 - Model weights: the `*.pt` files and `weights/clip` belong to the old YOLO/CLIP pipeline. The HuggingFace models are re-downloaded on first use; set `HF_HUB_OFFLINE=0` once.
-- The 34 raw panoramas: about 35 MB each, at `~/Documents/Projects/Digital Twin/Panorama/<road>/{Trees,Street Lamps,Road}/*.jpg`. `scene_classifier/all_photos/` holds local symlinks to them. To rebuild it:
-  `find "<Panorama folder>" -mindepth 2 -name "*.jpg" -exec ln -s {} scene_classifier/all_photos/ \;`
+- The full-size originals of the panoramas (11968×5984, about 35 MB each). They stay on the owner's machine at `~/Documents/Projects/Digital Twin/Panorama/<road>/{Trees,Street Lamps,Road}/*.jpg`.
+  **The repo has them resized to 8192×4096 in `photos/`** (34 photos plus `T1_test.jpg`, 214 MB). Use these: the pipeline works at 4096×2048 and cuts views at about 5100 px across, so the results are practically the same. `results_all/` was produced from the originals.
 - The `*.npy` class maps, the per-view images (`views/`) and `canopy_debug/`. Rerun the script to get them back.
 
 **In the repo**: the code, this handoff, the CSVs, `*_trees_objects_pano.jpg`, `*_classes_pano.jpg`,
@@ -49,7 +50,7 @@ and `results_all/compare_trees_objects/`, the latest run for review.
 
 ```bash
 cd ~/Documents/Projects/Classification/scene_classifier
-../venv/bin/python classify_scene.py --input all_photos --output results_all
+../venv/bin/python classify_scene.py --input ../photos --output results_all
 mkdir -p results_all/compare_trees_objects && cp results_all/R*/*_trees_objects_pano.jpg results_all/compare_trees_objects/
 ```
 
