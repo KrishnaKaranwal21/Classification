@@ -25,7 +25,7 @@ so check every image before claiming a change is an improvement.
 |---|---|
 | `scene_classifier/classify_scene.py` | the whole pipeline (single script) |
 | `detect_street_objects.py` (parent folder) | older pipeline; **imported for helpers only** (`PanoGrid`, `Segmenter`, `split_panorama`, `stitch_map`, `view_axes`, `smooth_view_seams`, `iou`, `view_point_to_pano`). Do not edit it. |
-| `photos/` | the 34 panoramas (+ `T1_test.jpg`) at 8192×4096; **use these as input** |
+| `photos/` | the 34 panoramas (+ `T1_test.jpg`) at full 11968×5984, JPEG quality 92; **use these as input** |
 | `scene_classifier/all_photos/` | (local only) symlinks to the full-size originals |
 | `scene_classifier/results_all/` | latest run: one folder per photo + combined CSVs |
 | `scene_classifier/results_all/compare_trees_objects/` | all 34 `*_trees_objects_pano.jpg` for side-by-side review |
@@ -40,7 +40,7 @@ GitHub: https://github.com/KrishnaKaranwal21/Classification
 - `venv/`: recreate it with `pip install -r requirements.txt`.
 - Model weights: the `*.pt` files and `weights/clip` belong to the old YOLO/CLIP pipeline. The HuggingFace models are re-downloaded on first use; set `HF_HUB_OFFLINE=0` once.
 - The full-size originals of the panoramas (11968×5984, about 35 MB each). They stay on the owner's machine at `~/Documents/Projects/Digital Twin/Panorama/<road>/{Trees,Street Lamps,Road}/*.jpg`.
-  **The repo has them resized to 8192×4096 in `photos/`** (34 photos plus `T1_test.jpg`, 214 MB). Use these: the pipeline works at 4096×2048 and cuts views at about 5100 px across, so the results are practically the same. `results_all/` was produced from the originals.
+  **The repo has them in `photos/`** (34 photos plus `T1_test.jpg`, 438 MB). They are at the **full 11968×5984 resolution**, re-saved as JPEG quality 92 with EXIF kept (about 13 MB each instead of about 35 MB) so they fit on GitHub. Re-saving changes the pixels slightly, so counts can differ from the originals by about ±1 per category. On R02A_P1 the original gives 19 trees, and quality 85 / 95 copies gave 18 / 19. **Do not shrink them.** An earlier 8192×4096 version lost 3–4 roadside trees per photo, because the trunk close-ups need full detail. `results_all/` was made from the untouched originals, which stay on the owner's machine.
 - The `*.npy` class maps, the per-view images (`views/`) and `canopy_debug/`. Rerun the script to get them back.
 
 **In the repo**: the code, this handoff, the CSVs, `*_trees_objects_pano.jpg`, `*_classes_pano.jpg`,
